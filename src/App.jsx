@@ -47,7 +47,7 @@ function App() {
   return (
     <div className="app">
 
-      {/* NAVBAR */}
+    
       <header className="navbar">
         <a href="#home" className="logo" onClick={closeMenu}>
           Ranjith<span>.</span>
@@ -75,7 +75,7 @@ function App() {
         </nav>
       </header>
 
-      {/* HOME */}
+      
       <section id="home" className="hero">
         <div className="hero-content">
           <p className="intro">HELLO, I'M</p>
@@ -132,7 +132,7 @@ function App() {
         </div>
       </section>
 
-      {/* ABOUT */}
+      
       <section id="about" className="section about">
         <div className="section-title">
           <p>01 / ABOUT ME</p>
@@ -177,7 +177,8 @@ function App() {
         </div>
       </section>
 
-      {/* SKILLS */}
+      
+
       <section id="skills" className="section skills">
         <div className="section-title">
           <p>02 / MY TOOLKIT</p>
@@ -198,7 +199,7 @@ function App() {
         </div>
       </section>
 
-      {/* PROJECTS */}
+    
       <section id="projects" className="section projects">
         <div className="section-title">
           <p>03 / MY WORK</p>
@@ -234,7 +235,7 @@ function App() {
         </div>
       </section>
 
-      {/* EXPERIENCE */}
+    
       <section id="experience" className="section experience">
         <div className="section-title">
           <p>04 / MY JOURNEY</p>
@@ -257,13 +258,11 @@ function App() {
             application debugging and responsive UI development.
           </p>
 
-          <p className="edit-note">
-            Add your actual company name, dates and achievements here.
-          </p>
+          
         </div>
       </section>
 
-      {/* CONTACT */}
+    
       <section id="contact" className="section contact">
         <p>05 / GET IN TOUCH</p>
 
@@ -279,7 +278,7 @@ function App() {
         </p>
 
         <a
-          href="mailto:your.email@example.com"
+          href="mailto:rajithkankati2@gmail.com"
           className="btn primary"
         >
           Send Email ↗
@@ -296,7 +295,6 @@ function App() {
         </div>
       </section>
 
-      {/* FOOTER */}
       <footer className="footer">
         <h3>Ranjith<span>.</span></h3>
         <p>Designed and developed with React.</p>
